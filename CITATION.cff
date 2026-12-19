@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this skill or its evaluation fixtures in research, you can cite this release."
+type: software
+title: "Research-Backed Development Loop"
+authors:
+  - name: "Jericoz-JC"
+    website: "https://github.com/Jericoz-JC"
+version: "0.1.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/Jericoz-JC/research-backed-development-loop"
+url: "https://github.com/Jericoz-JC/research-backed-development-loop/releases/tag/v0.1.0"
+keywords:
+  - agent skills
+  - benchmarking
+  - mutation testing
+  - formal verification
