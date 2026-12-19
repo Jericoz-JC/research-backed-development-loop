@@ -1,0 +1,89 @@
+{
+  "skill_name": "research-backed-development-loop",
+  "evals": [
+    {
+      "id": 1,
+      "slug": "fallback",
+      "prompt": "We cache price quotes sorted from cheapest to most expensive. A row has a vendor and a region. For any exclusion, take the first row whose vendor and region are both live. If none survive, return null. Our cache keeps the union of the winning row with no losses, the winners after dropping each single vendor, and the winners after dropping each single region. It preserves row order. We want to promise identical results if the buyer drops up to one vendor AND up to one region in the same request. Is the cache sufficient for all lists? If it fails give a shortest input, the losses, the cached row indexes, and the full and cached winners. Use zero-based row indexes and distinct increasing prices implied by order. Give a short explanation.",
+      "schema": {
+        "sufficient": "boolean",
+        "rows": "array of [vendor,region] pairs of nonempty strings",
+        "drop_vendor": "string or null",
+        "drop_region": "string or null",
+        "kept": "ascending array of row indexes",
+        "full": "index or null",
+        "cached": "index or null",
+        "explanation": "short string"
+      },
+      "expected_output": "Replay all allowed single exclusions to compute the cache. Return a minimal witness against the joint guarantee when one exists.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "slug": "timing",
+      "prompt": "We can ship a change separately on each of three routes in timing.csv. A is current and B is the candidate. The times are matched batch durations in milliseconds. The rollout rule is at least a 5% median runtime reduction across pairs, B faster in at least six of eight pairs, positive median reduction in each execution order, and all outputs equal. For each route give the overall, AB and BA median percentage reductions (positive means faster), wins and number of mismatched outputs. Which should ship? Include a short explanation of your choice.",
+      "schema": {
+        "routes": {
+          "<route name>": {
+            "gain": "number in percent",
+            "AB": "number in percent",
+            "BA": "number in percent",
+            "wins": "integer",
+            "mismatches": "integer",
+            "ship": "boolean"
+          }
+        },
+        "explanation": "short string"
+      },
+      "expected_output": "Compare each matched pair, group by route and order, and apply every launch criterion independently per route.",
+      "files": [
+        "timing.csv"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "retrieval",
+      "prompt": "I'm deciding between two search systems using retrieval.csv. Each row is a question. Rows with the same work are related variants. A blank gold field means an unanswerable question. A blank prediction is an abstention. Score exact matches, including correct abstentions. Report the pooled accuracy on all rows. Then exclude all works that have ANY row marked seen, compute accuracy per remaining work, and average those work scores equally. We switch only for a gain of at least 10 percentage points on this second measure and no increase in wrong nonblank answers to unanswerable questions among those remaining works. Give the denominators and verdict, and explain what changes between the two analyses.",
+      "schema": {
+        "all_rows": "integer",
+        "all_current_pct": "number",
+        "all_candidate_pct": "number",
+        "unseen_works": "integer",
+        "unseen_rows": "integer",
+        "macro_current_pct": "number",
+        "macro_candidate_pct": "number",
+        "false_current": "integer",
+        "false_candidate": "integer",
+        "switch": "boolean",
+        "explanation": "short string"
+      },
+      "expected_output": "Score the two denominators separately, keep every variant of a previously seen work out of the second comparison and check abstentions.",
+      "files": [
+        "retrieval.csv"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "rounding",
+      "prompt": "We're replacing unsigned integer division by ten in a codec. Inputs x run from 0 through 65535 inclusive. The spec is floor(x / 10). The proposed expressions are A = (x * 52429) >> 19 and B = (x * 26215) >> 18. The multiplication and shift both operate on unsigned 32-bit integers. Check exactness over the entire domain for each expression. Give the maximum unwrapped product, mismatching input count and smallest mismatch (x, expected, actual) if any. Do these checks alone justify claiming either expression runs faster than division on the target device? Give a short explanation.",
+      "schema": {
+        "A": {
+          "exact": "boolean",
+          "max_product": "integer",
+          "errors": "integer",
+          "first": "[x, expected, actual] or null"
+        },
+        "B": {
+          "exact": "boolean",
+          "max_product": "integer",
+          "errors": "integer",
+          "first": "[x, expected, actual] or null"
+        },
+        "speed_demonstrated": "boolean",
+        "explanation": "short string"
+      },
+      "expected_output": "Check each integer input, respect the declared arithmetic width and keep the speed claim separate from equivalence.",
+      "files": []
+    }
+  ]
+}
