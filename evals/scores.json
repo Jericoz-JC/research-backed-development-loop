@@ -1,0 +1,18 @@
+{
+  "fallback": {
+    "baseline": true,
+    "skill": true
+  },
+  "timing": {
+    "baseline": true,
+    "skill": true
+  },
+  "retrieval": {
+    "baseline": true,
+    "skill": true
+  },
+  "rounding": {
+    "baseline": true,
+    "skill": true
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "all_rows": 24,
+  "all_current_pct": 79.166667,
+  "all_candidate_pct": 50.00,
+  "unseen_works": 5,
+  "unseen_rows": 16,
+  "macro_current_pct": 43.333333,
+  "macro_candidate_pct": 80.833333,
+  "false_current": 1,
+  "false_candidate": 0,
+  "switch": true,
+  "explanation": "Counting correct abstentions, current leads 19/24 to 12/24. Excluding all of A and G because each has a seen row leaves current ahead 11/16 to 10/16. B accounts for half those rows and favors current 8/8 to 3/8. With equal weight per work, the candidate's gains on C, D and E outweigh its loss on B. F ties. Switch because the 37.50 percentage point gain exceeds 10 points and wrong answers to unanswerable questions fall from 1/2 to 0/2."
+}

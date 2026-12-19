@@ -1,0 +1,10 @@
+{
+  "sufficient": false,
+  "rows": [["A", "East"], ["B", "West"], ["B", "East"]],
+  "drop_vendor": "A",
+  "drop_region": "West",
+  "kept": [0, 1],
+  "full": 2,
+  "cached": null,
+  "explanation": "Row 0 wins unless A or East is dropped. Either single loss makes row 1 win, so the cache omits row 2. Dropping A and West together removes rows 0 and 1, leaving only row 2. Three rows are necessary. Row 0 is always cached when present. If row 1 wins after combined losses, one of those losses alone removes row 0 and still spares row 1, so row 1 is cached too."
+}

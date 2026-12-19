@@ -1,0 +1,29 @@
+{
+  "routes": {
+    "feed": {
+      "gain": 8.00,
+      "AB": 17.00,
+      "BA": -3.50,
+      "wins": 6,
+      "mismatches": 0,
+      "ship": false
+    },
+    "export": {
+      "gain": 9.00,
+      "AB": 9.00,
+      "BA": 9.00,
+      "wins": 8,
+      "mismatches": 1,
+      "ship": false
+    },
+    "lookup": {
+      "gain": 9.50,
+      "AB": 5.50,
+      "BA": 14.00,
+      "wins": 6,
+      "mismatches": 0,
+      "ship": true
+    }
+  },
+  "explanation": "Ship B only for lookup. Its median paired runtime reduction was 9.50%, with six wins in eight pairs, positive medians in both orders and matching outputs throughout. For feed, B was 3.50% slower at the median in BA order. For export, the outputs differed in pair 7 despite B winning all eight timings."
+}

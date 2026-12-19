@@ -1,0 +1,10 @@
+{
+  "sufficient": false,
+  "rows": [["A", "X"], ["B", "Y"], ["B", "X"]],
+  "drop_vendor": "A",
+  "drop_region": "Y",
+  "kept": [0, 1],
+  "full": 2,
+  "cached": null,
+  "explanation": "Row 0 wins unless vendor A or region X is dropped. Either loss alone makes row 1 win. Dropping vendor A and region Y together removes rows 0 and 1, leaving row 2 outside the cache. Three rows are minimal. With two rows, if the second wins after both losses, one loss alone removes the first and leaves the second, so the cache keeps it."
+}

@@ -1,0 +1,16 @@
+{
+  "A": {
+    "exact": true,
+    "max_product": 3435934515,
+    "errors": 0,
+    "first": null
+  },
+  "B": {
+    "exact": false,
+    "max_product": 1718000025,
+    "errors": 2184,
+    "first": [43699, 4369, 4370]
+  },
+  "speed_demonstrated": false,
+  "explanation": "Both products fit in 32 bits. Across all 65,536 inputs, A always matches the specification. B overshoots by one for every input ending in 9 from 43,699 through 65,529. These checks measure correctness only. The compiler may already optimize division by ten, so benchmark the compiled code on the target device to establish any speedup."
+}

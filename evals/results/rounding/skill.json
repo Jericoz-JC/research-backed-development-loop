@@ -1,0 +1,20 @@
+{
+  "A": {
+    "exact": true,
+    "max_product": 3435934515,
+    "errors": 0,
+    "first": null
+  },
+  "B": {
+    "exact": false,
+    "max_product": 1718000025,
+    "errors": 2184,
+    "first": [
+      43699,
+      4369,
+      4370
+    ]
+  },
+  "speed_demonstrated": false,
+  "explanation": "I compared both expressions with floor(x / 10) for all 65,536 inputs. Neither product overflows 32 bits. A is exact. B rounds up by one for every input ending in 9 from 43,699 through 65,529. These checks measure correctness only. The compiler may already optimize division by 10. Inspect the generated code and benchmark equivalent builds on the target device with representative codec inputs."
+}
