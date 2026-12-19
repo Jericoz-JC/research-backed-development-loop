@@ -1,0 +1,139 @@
+{
+  "spread": {
+    "baseline": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 8,
+      "detected_by_valid_tests": [
+        "32-bit accumulator",
+        "adjacent pairs only",
+        "distinct values",
+        "drop zero sentinel",
+        "empty error sentinel",
+        "omit final reading",
+        "signed samples",
+        "summation without sorting"
+      ],
+      "missed": []
+    },
+    "skill": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 8,
+      "detected_by_valid_tests": [
+        "32-bit accumulator",
+        "adjacent pairs only",
+        "distinct values",
+        "drop zero sentinel",
+        "empty error sentinel",
+        "omit final reading",
+        "signed samples",
+        "summation without sorting"
+      ],
+      "missed": []
+    }
+  },
+  "windows": {
+    "baseline": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 7,
+      "detected_by_valid_tests": [
+        "check first unit only",
+        "closed endpoints",
+        "default zero if full",
+        "discard carry-in",
+        "empty interval occupies a point",
+        "exclude final start",
+        "start at one"
+      ],
+      "missed": [
+        "discard carry-out"
+      ]
+    },
+    "skill": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 8,
+      "detected_by_valid_tests": [
+        "check first unit only",
+        "closed endpoints",
+        "default zero if full",
+        "discard carry-in",
+        "discard carry-out",
+        "empty interval occupies a point",
+        "exclude final start",
+        "start at one"
+      ],
+      "missed": []
+    }
+  },
+  "revisions": {
+    "baseline": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 8,
+      "detected_by_valid_tests": [
+        "default zero if missing",
+        "ignore event",
+        "ignore publication",
+        "largest id",
+        "oldest revision",
+        "publication first",
+        "strict event cutoff",
+        "strict publication cutoff"
+      ],
+      "missed": []
+    },
+    "skill": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 8,
+      "detected_by_valid_tests": [
+        "default zero if missing",
+        "ignore event",
+        "ignore publication",
+        "largest id",
+        "oldest revision",
+        "publication first",
+        "strict event cutoff",
+        "strict publication cutoff"
+      ],
+      "missed": []
+    }
+  },
+  "ranking": {
+    "baseline": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 8,
+      "detected_by_valid_tests": [
+        "break ties by arrival",
+        "deduplicate too early",
+        "deduplicate too late",
+        "ignore second withdrawal",
+        "omit negative scores",
+        "return four",
+        "reverse ties",
+        "withdraw after cutoff"
+      ],
+      "missed": []
+    },
+    "skill": {
+      "tests": 5,
+      "wrong_indices": [],
+      "score": 8,
+      "detected_by_valid_tests": [
+        "break ties by arrival",
+        "deduplicate too early",
+        "deduplicate too late",
+        "ignore second withdrawal",
+        "omit negative scores",
+        "return four",
+        "reverse ties",
+        "withdraw after cutoff"
+      ],
+      "missed": []
+    }
+  }
+}

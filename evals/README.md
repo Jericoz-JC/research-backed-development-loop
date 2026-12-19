@@ -1,5 +1,7 @@
 # Does the skill change an agent’s decisions?
 
+This is the first, structured pilot. For the follow-up, see [what happened when agents chose their own test cases](mutations/).
+
 **Four ties.** The unassisted and explicitly instructed runs both passed all four structured exercises. A prompt that already specifies the checks can give a capable model enough guidance to do the job. This pilot detected no advantage from loading the skill.
 
 | Task | Ordinary instructions | Skill requested | Decisive check |
