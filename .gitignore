@@ -21,3 +21,5 @@ node_modules/
 dist/
 evals/workspace/
 examples/ceiling-division/times.csv
+examples/sensor-spread/spread
+examples/sensor-spread/fresh*.csv
