@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research-Backed Development Loop"
+  short_description: "Test, challenge and verify measurable engineering claims"
+  default_prompt: "Use $research-backed-development-loop to test this change against a baseline, find counterexamples and check any formal guarantees."
